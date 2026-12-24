@@ -1,6 +1,9 @@
-name: Test Minimal
+name: Update data promo
+
 on:
   schedule:
+    # Tiap jam. Promo tidak berubah secepat gempa, jadi tidak perlu lebih
+    # sering — juga lebih sopan terhadap server sumber.
     - cron: "0 * * * *"
   workflow_dispatch: {}
 
@@ -12,7 +15,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  test:
+  fetch-and-publish:
     runs-on: ubuntu-latest
     steps:
-      - run: echo hi
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch promos and notify
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/fetch_promos.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/latest.json scripts/state.json
+          git diff --cached --quiet || git commit -m "chore: update data promo [skip ci]"
+          git push
