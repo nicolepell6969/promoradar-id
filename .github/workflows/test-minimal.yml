@@ -1,5 +1,16 @@
 name: Test Minimal
-on: push
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-promo-data
+  cancel-in-progress: false
+
 jobs:
   test:
     runs-on: ubuntu-latest
