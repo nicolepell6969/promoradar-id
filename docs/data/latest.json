@@ -1,14 +1,147 @@
 {
-  "generated_at_utc": "2026-12-26T04:38:41.029625+00:00",
+  "generated_at_utc": "2026-12-26T11:26:26.695782+00:00",
   "sources": [
     "gopay",
     "linkaja"
   ],
-  "count": 1,
-  "errors": [
-    "[gopay] gagal diambil: HTTPSConnectionPool(host='gopay.co.id', port=443): Read timed out. (read timeout=30)"
-  ],
+  "count": 16,
+  "errors": [],
   "promos": [
+    {
+      "id": "gopay-74016671c5714058",
+      "source": "gopay",
+      "merchant": "Tiket",
+      "title": "Promo tiket.com: Cashback Blibli Tiket Points s.d. Rp5.000 & Diskon s.d. Rp30.000",
+      "detail": "Daripada cuma diem di rumah mendingan kamu siapin rencana buat travel & staycation hemat! Tenang, jangan takut boros. Kamu bisa ikutan promo Tiket.com supaya dapet diskon atau cashback untuk pembelian tiket pesawat dan hotel kalo bayar pakai GoPay biar lebih hemat. Lihat lebih lengkap promo Tiket.com pakai GoPay di bawah ini, yuk! Syarat dan Ketentuan Promo tiket.com Kategori Periode Promo Minimum Transaksi Keterangan Promo Tiket.com Pengguna Baru 10 September–31 Desember 2026 Diskon Rp25.000 Rp500.000 Berlaku 1x transaks/pengguna/periode Promo berlaku untuk pemesanan hotel di aplikasi tike...",
+      "period": "2026-09-10 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-tiketcom-cashback-blibli-tiket-points-sd-rp5000-diskon-sd-rp30000"
+    },
+    {
+      "id": "gopay-7252c74f0bcda3e4",
+      "source": "gopay",
+      "merchant": "McD",
+      "title": "Promo McDonald’s: Cashback hingga 50.000 GoPay Coins",
+      "detail": "Kalo mau makan burger, kentang goreng, dan es krim terbaik ya di McDonald's. Apalagi, sekarang kamu bisa nikmati promo McDonald's yang bakal kasih kamu cashback kalau kamu bayar pakai GoPay. Lihat promo lengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo McDonald's Promo McDelivery Periode promo berlaku dari 1–31 Desember 2026. Cashback 50.000 GoPay Coins dengan minimal transaksi Rp 100.000 (termasuk Pajak dan biaya antar). Promo berlaku untuk 4x transaksi/pengguna/periode. Promo hanya berlaku transaksi layanan pesan antar menggunakan GoPay di aplikasi McDonald’s. Jumlah cashback yang ...",
+      "period": "2026-12-01 s/d 2027-01-27",
+      "url": "https://gopay.co.id/promo/promo-mcdonalds-cashback-hingga-50000-gopay-coins"
+    },
+    {
+      "id": "gopay-2389dfdf06599472",
+      "source": "gopay",
+      "merchant": "Alfamart",
+      "title": "Promo Alfamart: Belanja Apa Aja Makin Hemat Pakai GoPay",
+      "detail": "Alfamart dan GoPay punya promo yang menarik dan sayang banget kalo kamu lewatin. Promo-promo menarik ini bisa kamu nikmati bersama keluarga tercinta biar jajan atau belanja jadi lebih hemat. Cek promo Alfamart selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo Alfamart Kategori Periode Promo Minimum Transaksi Keterangan Promo Alfamart PSM (Promo Spesial Mingguan) 1–7 Desember 2026 8–15 Desember 2026 16–23 Desember 2026 24–31 Desember 2026 Tambahan cashback 2.000 GoPay Coins Rp15.000 - Berlaku untuk 1x transaksi/pengguna/periode - Promo berlaku untuk produk pilihan Promo Alfamart PWP...",
+      "period": "2026-12-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-alfamart-belanja-apa-aja-makin-hemat-pakai-gopay"
+    },
+    {
+      "id": "gopay-907c53dbec43422a",
+      "source": "gopay",
+      "merchant": "Alfamidi",
+      "title": "Promo Alfamidi: Belanja Apa Aja Makin Hemat Pakai GoPay",
+      "detail": "Kabar gembira untuk para seksi sibuk keluarga yang lagi mau belanja aneka kebutuhan harian untuk stok di rumah! Bukan kebetulan kamu lihat blog ini karena promo Alfamidi ini memang ada buat kamu. Cek selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo Alfamidi Kategori Promo Periode Promo Minimum Transaksi Promo Alfamidi JSM (Jumat Sabtu Minggu) 3–6 Desember 2026 11–13 Desember 2026 18–20 Desember 2026 24–27 Desember 2026 Tambahan cashback 2.000 GoPay Coins Rp15.000 Promo Alfamidi HAP (Hemat Satu Pekan) 7–13 Desember 2026 14–20 Desember 2026 21–27 Desember 2026 Tambahan cashback 2.00...",
+      "period": "2026-12-03 s/d 2026-12-27",
+      "url": "https://gopay.co.id/promo/promo-alfamidi-belanja-apa-aja-makin-hemat-pakai-gopay"
+    },
+    {
+      "id": "gopay-30e367b50d174a57",
+      "source": "gopay",
+      "merchant": "Google Play",
+      "title": "Promo Google Play GoPay: Top Up Game & Bayar Aplikasi Lebih Hemat",
+      "detail": "Top up game dan bayar aplikasi apa pun lebih hemat pakai GoPay dengan Promo Google Play yang bakal kasih kamu cashback. Yuk, bayar aplikasi dan game Google Play pakai GoPay, cuma sekali klik dan langsung dari aplikasi. Cek promo Google Play GoPay selengkapnya di bawah ini, ya! Promo Menghubungkan Akun GoPay di Google Play Cara Hubungkan GoPay ke Google Play Promo Gratis Kartu Gosok via Google Play Promo Pengguna Baru Google Play Promo Google Play Pengguna Baru via Publishers Promo Langganan Aplikasi MURAAAH Promo Google Play Cashback Pengguna Lama Promo Google Play Booster Season - 10x Play...",
+      "period": "2026-12-01 s/d 2027-08-31",
+      "url": "https://gopay.co.id/promo/promo-google-play-gopay-top-up-game-bayar-aplikasi-lebih-hemat"
+    },
+    {
+      "id": "gopay-8653281fb710240b",
+      "source": "gopay",
+      "merchant": "UniPin",
+      "title": "Promo UniPin: Cashback 90% (maks. 12.000 GoPay Coins)",
+      "detail": "Ada kabar gembira untuk kamu pencinta game di UniPin. Nikmatin promo UniPin untuk top up game pakai GoPay karena ada cashback spesial yang bikin kamu top up game gak mahal. Cek promo UniPin selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo UniPin Merchant Periode Promo Minimum Transaksi Keterangan UniPin 1 Oktober–31 Desember 2026 (10.00-23.59 WIB) Cashback 90% (maks. 12.000 GoPay Coins) Rp10.000 Hanya berlaku untuk transaksi Top Up Game Promo hanya berlaku untuk pengguna yang pertama kali bertransaksi di platform yang tertera di atas. Promo hanya berlaku di aplikasi GoPay. Promo b...",
+      "period": "2026-10-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-unipin-cashback-90-maks-12000-gopay-coins"
+    },
+    {
+      "id": "gopay-01582029d5ae833c",
+      "source": "gopay",
+      "merchant": "XXI",
+      "title": "Promo XXI & m.tix: Tiket Diskon Rp10.000 hingga Cashback 10.000 GoPay Coins",
+      "detail": "Ngabisin waktu emang paling enak sambil nonton film di bioskop. Apalagi kalo bayarnya gampang dan ada promonya. Nah, sekarang kamu bisa bayar tiket nonton di XXI dan beli makanan serta minuman di kafenya pake GoPay. Enaknya lagi sekarang lagi ada promo XXI dari GoPay, kamu bisa dapetin cashback banyak banget. Mantul kan? Cek selengkapnya promo XXI di bawah ini, yuk! Promo XXI: Tiket Bioskop Diskon Rp10.000 di Aplikasi GoPay Promo m.tix: Cashback 10.000 GoPay Coins Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Promo XXI : Tiket Bioskop Diskon...",
+      "period": "2026-11-01 s/d 2027-02-28",
+      "url": "https://gopay.co.id/promo/promo-xxi-mtix-tiket-diskon-rp10000-hingga-cashback-10000-gopay-coins"
+    },
+    {
+      "id": "gopay-f175af110d454b4b",
+      "source": "gopay",
+      "merchant": "Tokopedia",
+      "title": "Promo Tokopedia: Diskon s.d. Rp20.000",
+      "detail": "Udah siapin daftar belanja buat ikutan serunya promo Tokopedia dari GoPay? Pastinya promo-promo ini bikin belanja makin hemat. Simak promo Tokopedia selengkapnya di bawah ini, ya! Syarat dan Ketentuan Promo Tokopedia Periode Promo Minimum Transaksi Keterangan 1–31 Desember 2026 (00.00-23.59) Diskon s.d. Rp20.000 Rp99.000 Berlaku untuk Semua Pengguna Diskon s.d. Rp5.000 Rp25.000 Berlaku untuk Pengguna Setia GoPay di Tokopedia Diskon s.d. Rp7.000 Rp25.000 Berlaku untuk Pengguna Baru GoPay di Tokopedia Promo dapat dipakai untuk 1x transaksi/pengguna/periode. Promo berlaku untuk transaksi di To...",
+      "period": "2026-12-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-tokopedia-diskon-sd-rp20000"
+    },
+    {
+      "id": "gopay-f6bf48a73a013f18",
+      "source": "gopay",
+      "merchant": "Alfagift",
+      "title": "Promo Alfagift: Cashback dan Diskon",
+      "detail": "Mau tau tips jitu biar bisa belanja lebih hemat di Alfamart? Pakai aplikasi Alfagift aja karena Alfagift bakal ngasih tau kamu soal promo produk, undian, bahkan kupon gratis dari Alfamart. Menariknya lagi, dengan bertransaksi menggunakan GoPay di Alfagift, kamu bisa mendapatkan cashback GoPay Coins, lho. Jadi, kamu bisa belanja makin untung. Yuk, cari tau selengkapnya di bawah ini! Promo Alfagift: Hubungkan GoPay di Alfagift, Cashback hingga 30.000 GoPay Coins Promo Alfagift: Double A Poin Promo Alfagift: Potongan Harga dengan GoPay Top up game favoritmu termurah di GoPay Games. Bayar pakai...",
+      "period": "2026-11-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-alfagift-cashback-dan-diskon"
+    },
+    {
+      "id": "gopay-f2974f9cc31a6ccf",
+      "source": "gopay",
+      "merchant": "XL Prioritas",
+      "title": "Promo XL PRIORITAS: Cashback 10.000 GoPay Coins",
+      "detail": "Kuota udah jadi hal yang wajib banget selalu ada saat ini. Semua pekerjaan atau pun hiburan butuh koneksi internet. Tenang aja, kalo kamu bayar tagihan XL PRIORITAS pakai GoPay sekarang, kamu bisa dapat cashback. Cek info selengkapnya di bawah ini, yuk! Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Syarat dan Ketentuan Promo XL PRIORITAS Kategori Periode Promo Minimum Transaksi Promo XL Prioritas 1 Oktober–31 Desember 2026 (00.00-23.59 WIB) Cashback 50% (maks. 10.000 GoPay Coins) Tanpa minimum transaksi Berlaku untuk pengguna Baru GoPay di X...",
+      "period": "2026-10-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-xl-prioritas-cashback-10000-gopay-coins"
+    },
+    {
+      "id": "gopay-91e354bf5af6c665",
+      "source": "gopay",
+      "merchant": "Spotify Premium",
+      "title": "Promo Spotify Premium Pakai GoPay: 3 Bulan Mulai Rp29.900",
+      "detail": "Sekarang, ada promo Spotify Premium yang bisa kasih kamu kemudahan nikmati lagu kesukaan sambil rebahan tanpa khawatir keganggu iklan. Menariknya lagi, kamu bisa lebih hemat karena ada tambahan cashback dengan bayar pakai GoPay. C ek informasi lengkap promo Spotify Premium GoPay di bawah ini, yuk! Syarat dan Ketentuan Promo Langganan Spotify GoPay Cara Bayar Langganan Spotify Premium Pakai GoPay Syarat dan Ketentuan Promo Langganan Spotify GoPay Kategori Periode Promo Skema Promo Spotify Web 1 Agustus 2026– 31 Desember 2027 Spotify Web Setengah Harga Cashback 50% (maks. Rp30.000) tanpa mini...",
+      "period": "2026-08-01 s/d 2027-12-31",
+      "url": "https://gopay.co.id/promo/promo-spotify-premium-pakai-gopay-3-bulan-mulai-rp29900"
+    },
+    {
+      "id": "gopay-80040515eeb46cad",
+      "source": "gopay",
+      "merchant": "TikTok Shop",
+      "title": "Promo TikTok Shop by Tokopedia: Diskon s.d. Rp20.000",
+      "detail": "Gak cuma ngasih video pendek yang penuh hiburan, aplikasi TikTok juga punya platfom belanja online, lho. Kamu bisa nikmati beragam promo di TikTok Shop by Tokopedia dan bayarnya pakai GoPay buat belanja apa pun lebih hemat dan praktis. Cek selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo TikTok Shop by Tokopedia Periode Promo Minimum Transaksi Keterangan 1−31 Desember 2026 (00.00-23.59) Diskon s.d. Rp20.000 Rp50.000 Berlaku untuk Semua Pengguna Diskon s.d. Rp10.000 Rp30.000 Berlaku untuk Pengguna Baru GoPay di TikTok Shop Promo dapat dipakai untuk 1x transaksi/pengguna/periode. Pr...",
+      "period": "2026-12-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-tiktok-shop-by-tokopedia-diskon-sd-rp20000"
+    },
+    {
+      "id": "gopay-e8214e84b5de6181",
+      "source": "gopay",
+      "merchant": "MyTelkomsel",
+      "title": "Promo MyTelkomsel: Cashback hingga 150.000 GoPay Coins",
+      "detail": "Beli dan bayar pulsa dan paket data Telkomsel sekarang gak lagi mahal karena ada promo spesial kalo bayarnya pakai GoPay. Nikmati promo MyTelkomsel yang bakal kasih kamu cashback dari GoPay biar kamu bisa bayar transaksi pulsa dan paket data dengan murah. Cek selengkapnya di sini, yuk! Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Syarat dan Ketentuan Promo MyTelkomsel Kategori Periode Promo Minimum Transaksi Keterangan Promo MyTelkomsel Paket Data 1 Oktober–31 Desember 2026 (10.00-23.59 WIB) Cashback 50% (maks. 10.000 GoPay Coins) Rp20.000 ...",
+      "period": "2026-10-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-mytelkomsel-cashback-hingga-150000-gopay-coins"
+    },
+    {
+      "id": "gopay-26e2c92b221cb57a",
+      "source": "gopay",
+      "merchant": "bima",
+      "title": "Promo bima+: Cashback hingga 10.000 GoPay Coins",
+      "detail": "Buat kamu pengguna Tri yang pengen nikmati internetan seharian sambil dengerin lagu kesukaan dan mabar pake skin idaman, mending beli paket data sekarang di bima+. Mumpung lagi ada promo bima+ pakai GoPay yang bakal kasih kamu bonus cashback buat beli atau isi paket data Tri. Cek selengkapnya di bawah ini, yuk! Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Syarat dan Ketentuan Promo bima+ Kategori Promo Periode Promo Minimum Transaksi Keterangan Promo bima+ Reguler 1 Oktober–31 Desember 2026 (00.00-23.59 WIB) Cashback 50% (maks. 10.000 GoPay...",
+      "period": "2026-10-01 s/d 2026-12-31",
+      "url": "https://gopay.co.id/promo/promo-bima-cashback-hingga-10000-gopay-coins"
+    },
+    {
+      "id": "gopay-a008eb949a9e6be9",
+      "source": "gopay",
+      "merchant": "XL Prabayar",
+      "title": "Promo XL Prabayar: Cashback hingga 10.000 GoPay Coins",
+      "detail": "Mau internetan seharian tapi bingung pilih yang mana? Mending beli paket data XL atau Axis pakai GoPay. Lebih murah dan banyak bonus juga, lho. Kamu jadi bisa nikmati promo buat beli atau isi paket data. Cek selengkapnya di bawah ini, yuk! Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Syarat dan Ketentuan Promo XL Prabayar Kategori Periode Promo Minimum Transaksi Keterangan Promo XL Prabayar Reguler 1 Oktober–30 Desember 2026 (00.00-23.59 WIB) Cashback 50% (maks. 10.000 GoPay Coins) Rp20.000 Berlaku untuk Pengguna Baru GoPay di myXL Promo XL...",
+      "period": "2026-10-01 s/d 2027-01-02",
+      "url": "https://gopay.co.id/promo/promo-xl-prabayar-cashback-hingga-10000-gopay-coins"
+    },
     {
       "id": "linkaja-4140ea524c192fb0",
       "source": "linkaja",
