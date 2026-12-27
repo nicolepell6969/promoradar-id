@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T15:51:52.201574+00:00",
+  "generated_at_utc": "2026-12-27T20:21:47.876952+00:00",
   "sources": [
     "gopay",
     "linkaja"
@@ -33,15 +33,6 @@
       "detail": "Alfamart dan GoPay punya promo yang menarik dan sayang banget kalo kamu lewatin. Promo-promo menarik ini bisa kamu nikmati bersama keluarga tercinta biar jajan atau belanja jadi lebih hemat. Cek promo Alfamart selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo Alfamart Kategori Periode Promo Minimum Transaksi Keterangan Promo Alfamart PSM (Promo Spesial Mingguan) 1–7 Desember 2026 8–15 Desember 2026 16–23 Desember 2026 24–31 Desember 2026 Tambahan cashback 2.000 GoPay Coins Rp15.000 - Berlaku untuk 1x transaksi/pengguna/periode - Promo berlaku untuk produk pilihan Promo Alfamart PWP...",
       "period": "2026-12-01 s/d 2026-12-31",
       "url": "https://gopay.co.id/promo/promo-alfamart-belanja-apa-aja-makin-hemat-pakai-gopay"
-    },
-    {
-      "id": "gopay-907c53dbec43422a",
-      "source": "gopay",
-      "merchant": "Alfamidi",
-      "title": "Promo Alfamidi: Belanja Apa Aja Makin Hemat Pakai GoPay",
-      "detail": "Kabar gembira untuk para seksi sibuk keluarga yang lagi mau belanja aneka kebutuhan harian untuk stok di rumah! Bukan kebetulan kamu lihat blog ini karena promo Alfamidi ini memang ada buat kamu. Cek selengkapnya di bawah ini, yuk! Syarat dan Ketentuan Promo Alfamidi Kategori Promo Periode Promo Minimum Transaksi Promo Alfamidi JSM (Jumat Sabtu Minggu) 3–6 Desember 2026 11–13 Desember 2026 18–20 Desember 2026 24–27 Desember 2026 Tambahan cashback 2.000 GoPay Coins Rp15.000 Promo Alfamidi HAP (Hemat Satu Pekan) 7–13 Desember 2026 14–20 Desember 2026 21–27 Desember 2026 Tambahan cashback 2.00...",
-      "period": "2026-12-03 s/d 2026-12-27",
-      "url": "https://gopay.co.id/promo/promo-alfamidi-belanja-apa-aja-makin-hemat-pakai-gopay"
     },
     {
       "id": "gopay-30e367b50d174a57",
@@ -141,6 +132,15 @@
       "detail": "Mau internetan seharian tapi bingung pilih yang mana? Mending beli paket data XL atau Axis pakai GoPay. Lebih murah dan banyak bonus juga, lho. Kamu jadi bisa nikmati promo buat beli atau isi paket data. Cek selengkapnya di bawah ini, yuk! Top up game favoritmu termurah di GoPay Games. Bayar pakai aplikasi GoPay #DompetAndalanGamers! Syarat dan Ketentuan Promo XL Prabayar Kategori Periode Promo Minimum Transaksi Keterangan Promo XL Prabayar Reguler 1 Oktober–30 Desember 2026 (00.00-23.59 WIB) Cashback 50% (maks. 10.000 GoPay Coins) Rp20.000 Berlaku untuk Pengguna Baru GoPay di myXL Promo XL...",
       "period": "2026-10-01 s/d 2027-01-02",
       "url": "https://gopay.co.id/promo/promo-xl-prabayar-cashback-hingga-10000-gopay-coins"
+    },
+    {
+      "id": "gopay-50bf181e2ba050d6",
+      "source": "gopay",
+      "merchant": "Indomaret",
+      "title": "Promo Indomaret: Belanja Apa Aja Makin Hemat Pakai GoPay",
+      "detail": "Mau jajan atau belanja di Indomaret? Sekarang kamu bisa gunakan GoPay untuk bayar, lho! Selain praktis, ada promo Indomaret yang bakal sayang banget kalau kamu lewatkan. Cek selengkapnya di bawah ini, ya! Syarat dan Ketentuan Promo Indomaret Kategori Periode Promo Minimum Transaksi Keterangan Promo Indomaret Paling Murah 3–9 Desember 2026 10–16 Desember 2026 17–23 Desember 2026 24–30 Desember 2026 31 Desember 2026–6 Januari 2027 Cashback 2.000 GoPay Coins Rp15.000 - Promo hanya berlaku untuk produk pilihan tiap periode - Setiap 1 pengguna hanya mendapatkan 1x cashback selama periode promo -...",
+      "period": "2026-11-26 s/d 2027-01-06",
+      "url": "https://gopay.co.id/promo/promo-indomaret-belanja-apa-aja-makin-hemat-pakai-gopay"
     },
     {
       "id": "linkaja-4140ea524c192fb0",
