@@ -1,11 +1,13 @@
 {
-  "generated_at_utc": "2026-12-31T02:09:14.707434+00:00",
+  "generated_at_utc": "2026-12-31T10:12:21.701927+00:00",
   "sources": [
     "gopay",
     "linkaja"
   ],
-  "count": 16,
-  "errors": [],
+  "count": 15,
+  "errors": [
+    "[linkaja] gagal diambil: 403 Client Error: Forbidden for url: https://www.linkaja.id/promo/load_data/0"
+  ],
   "promos": [
     {
       "id": "gopay-74016671c5714058",
@@ -141,15 +143,6 @@
       "detail": "Mau jajan atau belanja di Indomaret? Sekarang kamu bisa gunakan GoPay untuk bayar, lho! Selain praktis, ada promo Indomaret yang bakal sayang banget kalau kamu lewatkan. Cek selengkapnya di bawah ini, ya! Syarat dan Ketentuan Promo Indomaret Kategori Periode Promo Minimum Transaksi Keterangan Promo Indomaret Paling Murah 3–9 Desember 2026 10–16 Desember 2026 17–23 Desember 2026 24–30 Desember 2026 31 Desember 2026–6 Januari 2027 Cashback 2.000 GoPay Coins Rp15.000 - Promo hanya berlaku untuk produk pilihan tiap periode - Setiap 1 pengguna hanya mendapatkan 1x cashback selama periode promo -...",
       "period": "2026-11-26 s/d 2027-01-06",
       "url": "https://gopay.co.id/promo/promo-indomaret-belanja-apa-aja-makin-hemat-pakai-gopay"
-    },
-    {
-      "id": "linkaja-4140ea524c192fb0",
-      "source": "linkaja",
-      "merchant": "LinkAja",
-      "title": "Isi Saldo LinkAja Mudah di BSI",
-      "detail": "Sobat LinkAja, Kamu bisa top up saldo LinkAja Syariah kamu melalui BSI loh! bisa dari Byond, BSI Mobile, & BSI-Net ! Caranya: Melalui BSI Mobile 1. Masuk ke Aplikasi BSI Mobile 2. Pilih menu 'Top Up eWallet', lalu pilih 'Layanan Syariah LinkAja' 3. Masukkan nomor handphone yang terdaftar di LinkAja pada kolom 'Masukkan Kode/ID' 4. Masukkan nominal isi saldo 5. Masukkan PIN BSI Mobile 6. Konfirmasi transaksi, lalu ikuti langkah selanjutnya untuk menyelesaikan transaksi 7. Alhamdulillah, Top up berhasil! Melalui BSI-Net 1. Log in ke website BSI-Net 2. Pilih menu 'Pembelian' 3. Pilih nomor rek...",
-      "period": "2024-05-01 s/d 31 Dec 2026",
-      "url": "https://www.linkaja.id/promo"
     }
   ]
 }
